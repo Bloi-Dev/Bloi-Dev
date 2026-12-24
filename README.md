@@ -4,8 +4,8 @@
 </picture>
 
 <p align="center">
-  <strong><a href="https://www.linkedin.com/in/brandon-loi">LinkedIn ↗</a></strong> &nbsp; · &nbsp;
-  <a href="#operations-projects">Operations projects</a> &nbsp; · &nbsp;
+  <strong><a href="https://www.linkedin.com/in/brandon-loi">Connect on LinkedIn ↗</a></strong> &nbsp; · &nbsp;
+  <a href="#linkedin">LinkedIn</a> &nbsp; · &nbsp;
   <a href="#apple">Apple</a> &nbsp; · &nbsp;
   <a href="#public-repositories">Code</a> &nbsp; · &nbsp;
   <a href="#toolkit">Toolkit</a>
@@ -13,7 +13,7 @@
 
 I’m **Brandon**, a UC Santa Cruz computer science graduate and security operations supervisor. I build tools to help teams answer three questions at shift change. **What happened? What’s still open? Who’s handling it?**
 
-## Operations projects
+## LinkedIn
 
 > **~30 minutes → 3 minutes** per initial alert review
 >
