@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="315" viewBox="0 0 1200 315" role="img" aria-labelledby="title desc">
+  <title id="title">Brandon Loi — Software and automation</title>
+  <desc id="desc">A lighthouse above the Pacific at sunset on a forested stretch of the California coast.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#171947"/><stop offset=".31" stop-color="#533780"/><stop offset=".52" stop-color="#cc5987"/><stop offset=".72" stop-color="#ff986f"/><stop offset="1" stop-color="#ffc77b"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#fb8390"/><stop offset=".16" stop-color="#9954a0"/><stop offset=".63" stop-color="#473a88"/><stop offset="1" stop-color="#162453"/>
+    </linearGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#08132e"/><stop offset=".32" stop-color="#0b1536" stop-opacity=".98"/><stop offset=".64" stop-color="#121645" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff7b4"/><stop offset="1" stop-color="#ffb35a"/>
+    </linearGradient>
+    <linearGradient id="beam">
+      <stop stop-color="#ffe899" stop-opacity="0"/><stop offset="1" stop-color="#fff6bd" stop-opacity=".52"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffb753" stop-opacity=".65"/><stop offset="1" stop-color="#ff9166" stop-opacity="0"/>
+    </radialGradient>
+    <path id="pine" d="M0 0l-6 22 3-1-8 17 5-2-9 19 6-3-11 20 9-3-12 18 20-5v18h6V82l20 5-12-18 9 3-11-20 6 3-9-19 5 2-8-17 3 1Z"/>
+    <path id="star" d="M0-6 1-1 6 0 1 1 0 6-1 1-6 0-1-1Z"/>
+    <clipPath id="frame"><rect width="1200" height="315" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="315" fill="url(#sky)"/>
+    <circle cx="822" cy="179" r="170" fill="url(#glow)"/>
+    <g fill="#ffefd7">
+      <use xlink:href="#star" x="659" y="67"/><use xlink:href="#star" x="902" y="37"/><use xlink:href="#star" x="1151" y="25"/>
+      <path stroke="#fff" stroke-linecap="round" stroke-width="2" d="M742 32h.1m-55 65h.1M800 90h.1m69-24h.1M551 30h.1m23 64h.1M1034 27h.1m39 28h.1M944 70h.1M775 65h.1M620 45h.1M853 29h.1M1000 60h.1M709 56h.1"/>
+    </g>
+    <circle cx="822" cy="179" r="65" fill="url(#sun)"/>
+    <path fill="#ffb197" opacity=".65" d="M591 144l79-5 33 2 13-3 64 6ZM839 161l55-5 30 3 36-1 20 3ZM720 177l21-3 68 3Z"/>
+    <path fill="#9b537e" d="M450 127l58-13 36 12 22-2 33 21 24-3 32 14 25 3 40 24 45 7 26 16 41 8H450Z"/>
+    <path fill="#503e82" d="M425 129l100-6 70 44 23-5 37 18 40 6 35 19 46 9H425Z"/>
+    <path fill="#232956" d="M366 142h175l56 26 17 23 40 10 22 13H366Z"/>
+    <path fill="url(#sea)" d="M0 214h1200v101H0z"/>
+    <path fill="#ffd288" d="M752 214h144l-47 3 31 2-99 1 23-3Zm27 10h83l-31 3-16-1-41 1Zm22 7h47l-4 2h-53Zm-7 7h33l17 2-59 1Zm4 8h28l-18 2h-15Zm33 2h16l-7 2Zm-19 8h24l-11 2h-26Zm-21 10h28l-10 2Zm32 8h19l-24 2Z"/>
+    <path fill="none" stroke="#ffabc2" stroke-width="1.5" opacity=".56" d="M701 219h49m-117 12h106m9 2h23m-77 9h27m-123 9h97m41 4h42m93-29h57m-65 13h26m-148 48h52m61-29h45m-202 15h42"/>
+    <path fill="#25265a" d="M1200 128l-67-10-48 35-41 17-115 28-30 13-38 6h339Z"/>
+    <g fill="#261e48">
+      <use xlink:href="#pine" transform="translate(1090 92) scale(.68)"/><use xlink:href="#pine" transform="translate(1111 64) scale(.96)"/><use xlink:href="#pine" transform="translate(1130 94) scale(.7)"/><use xlink:href="#pine" transform="translate(1068 116) scale(.45)"/>
+    </g>
+    <path fill="url(#beam)" d="M1009 103 744 43v63l265 1Z"/>
+    <g fill="#101533">
+      <path fill="#ffdda8" d="M1001 114h17l7 69h-32z"/>
+      <path fill="#b25b77" d="M1010 114h8l7 69h-12Z"/>
+      <path d="M995 110h28v5h-28zm4-12h20v13h-20zm-3 0 13-10 13 10zm12-16h2v10h-2zM1005 126h4v7h-4zm-2 20h4v7h-4zm-2 20h6v15h-6z"/>
+      <path fill="#fff6bc" d="M1001 100h8v9h-8zm10 0h6v9h-6z"/>
+      <path fill="#ffb786" d="M1024 161h27v19h-27z"/>
+      <path d="M1019 162l9-12h20l9 12zm20 4h6v11h-6z"/>
+      <path d="M1200 144l-66 8-19 11-42 5-17 9-66 1-20 8-17 2-12 15-28 6-6 12-14 3-18 8 66-1 18 6 42 1 36 17h163Z"/>
+      <path fill="#443161" d="M990 179l-23 8-12 3-12 15-25 5-9 11 23-7 7 3 30-20-4-4Zm5 8-12 17 16-9 4-8z"/>
+    </g>
+    <g fill="#080f26">
+      <use xlink:href="#pine" transform="translate(1144 60) scale(1.75)"/><use xlink:href="#pine" transform="translate(1195 -20) scale(2.6)"/><use xlink:href="#pine" transform="translate(1100 127) scale(1.16)"/><use xlink:href="#pine" transform="translate(1074 146) scale(.93)"/>
+      <path d="M1200 179l-63 10-50 29-44 14-6 13-70 13-13 20-54 10-26 27h326zM0 236l495-15 99 22 45 28 85 20 35 24H0Z"/>
+    </g>
+    <path stroke="#222044" stroke-width="3" fill="none" stroke-linecap="round" d="M702 117q10-3 16 5 3-9 12-10m-3-16q6-1 10 4 2-6 8-7m144 40q7-1 12 5 2-6 9-8"/>
+    <rect width="1200" height="315" fill="url(#shade)"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <g fill="#64f5df">
+        <path d="M61 58l12 10-12 10m16 0h16" stroke="#64f5df" stroke-width="5" fill="none"/>
+        <text x="109" y="76" font-size="22" letter-spacing="4" font-weight="bold">BLOI-DEV</text>
+      </g>
+      <text x="54" y="177" font-weight="bold" font-size="92" letter-spacing="-3" fill="#fff">Brandon Loi</text>
+      <text x="60" y="232" font-size="32" fill="#dce6ff">Software &amp; automation</text>
+    </g>
+  </g>
+</svg>
