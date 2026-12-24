@@ -25,7 +25,7 @@ I’m **Brandon**, a UC Santa Cruz computer science graduate and security operat
 
 ## Apple
 
-**Security operations through Allied Universal** · Cupertino, CA · Dec 2024 – Jul 2026
+**Security Operations** · Cupertino, CA · Dec 2024 – Jul 2026
 
 | Role | What I worked on |
 | :--- | :--- |
