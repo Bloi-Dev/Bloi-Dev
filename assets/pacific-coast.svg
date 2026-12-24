@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="315" viewBox="0 0 1200 315" role="img" aria-labelledby="title desc">
-  <title id="title">Brandon Loi — Software and automation</title>
+  <title id="title">Brandon Loi — Software and Automation</title>
   <desc id="desc">A lighthouse above the Pacific at sunset on a forested stretch of the California coast.</desc>
   <defs>
     <linearGradient id="sky" x2="0" y2="1">
@@ -66,7 +66,7 @@
         <text x="109" y="76" font-size="22" letter-spacing="4" font-weight="bold">BLOI-DEV</text>
       </g>
       <text x="54" y="177" font-weight="bold" font-size="92" letter-spacing="-3" fill="#fff">Brandon Loi</text>
-      <text x="60" y="232" font-size="32" fill="#dce6ff">Software &amp; automation</text>
+      <text x="60" y="232" font-size="32" fill="#dce6ff">Software &amp; Automation</text>
     </g>
   </g>
 </svg>

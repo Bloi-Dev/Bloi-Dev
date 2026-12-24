@@ -1,4 +1,7 @@
-<img src="./assets/pacific-coast.svg" width="100%" alt="Brandon Loi · Bloi-Dev · Software and automation">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/pacific-coast.svg">
+  <img src="./assets/pacific-coast.gif" width="100%" alt="Brandon Loi · Bloi-Dev · Software &amp; Automation">
+</picture>
 
 <p align="center">
   <strong><a href="https://www.linkedin.com/in/brandon-loi">LinkedIn ↗</a></strong> &nbsp; · &nbsp;
