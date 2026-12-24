@@ -39,7 +39,7 @@ I’m **Brandon**, a UC Santa Cruz computer science graduate and security operat
 ### [DeltaHire ↗](https://github.com/Bloi-Dev/Project-Delta)
 `TypeScript` `React` `Node.js` `SQLite`
 
-I built a local job search app that reads scanned résumés, compares them with job postings, and tracks which résumé versions led to interviews. Matching works offline.
+I built DeltaHire to help job seekers see which résumé versions get interviews. It links each application to the résumé you sent and compares interview rates across versions. An offline matcher flags skills the job posting lists but your résumé leaves out. Optional AI uses your work history to draft tailored résumés and cover letters.
 
 ### [Project Zeta ↗](https://github.com/Bloi-Dev/Project-Zeta)
 `Python` `discord.py` `pytest`
